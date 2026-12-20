@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>orpix | Security Cameras</title>
+<meta name="claude:search" content="Orpix is a bilingual English and Arabic online store page for surveillance and security cameras. Visitors switch language, browse a section per brand, search, add cameras to a cart and send the order on WhatsApp. Black to white gradient with light purple accents, modern electronics store look.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--pu:#b79ae6;--pu2:#7e5bb5;--ink:#15111f;--mute:#6b6480;--line:#e6e1f0;--bg:#f6f4fb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px;height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:Inter,Cairo,sans-serif}
+[dir=rtl] body,[dir=rtl] button,[dir=rtl] input{font-family:Cairo,Inter,sans-serif}
+.dark{background:linear-gradient(180deg,#07060b 0%,#0e0a18 55%,#2a2140 80%,var(--bg) 100%);color:#fff;padding-bottom:70px}
+header{position:sticky;top:0;z-index:10;background:rgba(7,6,11,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08);padding:12px 20px;padding-top:calc(12px + env(safe-area-inset-top,0px))}
+.top{display:flex;align-items:center;gap:12px;max-width:1150px;margin:auto}
+.logo{font-weight:800;font-size:26px;color:#fff;letter-spacing:.5px}.logo b{color:var(--pu)}
+.search{flex:1;min-width:0;padding:10px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.07);color:#fff;font:inherit;font-size:14px}
+.search::placeholder{color:#a79fbd}
+.btn{border:0;border-radius:12px;background:var(--pu);color:#15111f;padding:10px 18px;font:inherit;font-weight:600;font-size:14px;cursor:pointer;transition:.2s}
+.btn:hover{background:#fff}
+.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.25)}
+.ghost:hover{background:rgba(255,255,255,.12)}
+.tabs{display:flex;gap:8px;overflow-x:auto;max-width:1150px;margin:12px auto 0;padding-bottom:2px}
+.tab{white-space:nowrap;border:1px solid rgba(255,255,255,.18);background:transparent;color:#d9d2ea;border-radius:10px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
+.tab.on{background:var(--pu);color:#15111f;border-color:var(--pu);font-weight:600}
+.hero{max-width:1150px;margin:0 auto;padding:70px 20px 10px;text-align:center}
+.hero small{color:var(--pu);letter-spacing:2px;font-weight:600;font-size:12px;text-transform:uppercase}
+.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.15;margin:14px 0;font-weight:800}
+.hero h1 span{color:var(--pu)}
+.hero p{color:#c4bcd8;max-width:560px;margin:0 auto 26px;line-height:1.7}
+.stats{display:flex;justify-content:center;gap:34px;margin-top:34px;flex-wrap:wrap}
+.stats div{font-size:24px;font-weight:800}.stats span{display:block;font-size:12px;color:#b3abc9;font-weight:400}
+.feat{max-width:1150px;margin:-34px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;position:relative}
+.feat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 6px 20px rgba(30,20,60,.08);font-size:14px;font-weight:600}
+.feat span{display:block;font-weight:400;color:var(--mute);font-size:12px;margin-top:3px}
+section{max-width:1150px;margin:44px auto 0;padding:0 20px}
+section h2{display:flex;align-items:center;gap:12px;font-size:22px;margin:0 0 16px}
+.bi{width:38px;height:38px;border-radius:10px;background:#0e0a18;color:var(--pu);display:grid;place-items:center;font-weight:800}
+section h2 small{color:var(--mute);font-weight:400;font-size:13px;margin-inline-start:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(60,40,110,.16)}
+.ic{height:120px;background:linear-gradient(135deg,#0e0a18,#2f2450);display:grid;place-items:center}
+.cb{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{margin:0;font-size:16px}.cb p{margin:0;font-size:13px;color:var(--mute);flex:1;line-height:1.5}
+.tag{font-size:11px;color:var(--pu2);font-weight:600}
+.pr{font-weight:800;font-size:18px}
+.cb .btn{background:#15111f;color:#fff;width:100%}.cb .btn:hover{background:var(--pu2)}
+.empty{text-align:center;color:var(--mute);padding:50px}
+#cart{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(380px,100%);background:#fff;z-index:20;transform:translateX(105%);transition:.3s;padding:18px;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.25);color:var(--ink)}
+[dir=rtl] #cart{transform:translateX(-105%)}
+#cart.open{transform:none!important}
+#items{flex:1;overflow:auto}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.q button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:#f1edf9;cursor:pointer}
+#cart .btn{background:#15111f;color:#fff}#cart .btn:hover{background:var(--pu2)}
+.cx{background:#f1edf9;color:var(--ink);border:0;border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}
+footer{text-align:center;color:var(--mute);padding:50px 16px 40px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="dark">
+<header>
+ <div class="top">
+  <div class="logo">or<b>pix</b></div>
+  <input class="search" id="s">
+  <button class="btn ghost" id="lg">عربي</button>
+  <button class="btn" id="cb"><span data-t="cart"></span> (<span id="cn">0</span>)</button>
+ </div>
+ <div class="tabs" id="tabs"></div>
+</header>
+<div class="hero">
+ <small data-t="eyebrow"></small>
+ <h1 data-t="h1"></h1>
+ <p data-t="sub"></p>
+ <a class="btn" href="#Hikvision" data-t="shop"></a>
+ <div class="stats"><div>5<span data-t="s1"></span></div><div>15+<span data-t="s2"></span></div><div>24/7<span data-t="s3"></span></div></div>
+</div>
+</div>
+<div class="feat">
+ <div><span style="color:var(--ink);font-size:14px;margin:0" data-t="f1"></span><span data-t="f1d"></span></div>
+ <div><span style="color:var(--ink);font-size:14px;margin:0" data-t="f2"></span><span data-t="f2d"></span></div>
+ <div><span style="color:var(--ink);font-size:14px;margin:0" data-t="f3"></span><span data-t="f3d"></span></div>
+</div>
+<main id="main"></main>
+<footer>© orpix — <span data-t="foot"></span></footer>
+
+<aside id="cart">
+ <div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0" data-t="cart"></h3><button class="cx" id="cx" data-t="close"></button></div>
+ <div id="items"></div>
+ <div style="font-weight:800;font-size:18px;margin:12px 0"><span data-t="total"></span>: <span id="tot">0</span> <span data-t="cur"></span></div>
+ <button class="btn" id="wa" data-t="order"></button>
+</aside>
+
+<script>
+var PHONE="201000000000"; // change number here
+var T={en:{
+cart:"Cart",close:"Close ✕",total:"Total",cur:"EGP",order:"Order on WhatsApp",add:"Add to cart",added:"✓ Added",ph:"Search cameras...",
+eyebrow:"Professional Security Solutions",h1:"See everything. <span>Miss nothing.</span>",sub:"Top surveillance camera brands in one place. Pick a brand, add to cart, and send your order in seconds.",shop:"Shop now",
+s1:"Brands",s2:"Models",s3:"Support",f1:"Free Consultation",f1d:"We help you pick the right setup",f2:"Warranty Included",f2d:"On all products",f3:"Installation Support",f3d:"Guidance from our team",
+foot:"Prices and data are samples and easy to edit",all:"All",items:" products",empty:"No results found",cartEmpty:"Your cart is empty",msg:"New order from orpix:",tl:"Total",lg:"عربي"},
+ar:{
+cart:"السلة",close:"إغلاق ✕",total:"الإجمالي",cur:"جنيه",order:"اطلب عبر واتساب",add:"أضف للسلة",added:"✓ تمت الإضافة",ph:"ابحث عن كاميرا...",
+eyebrow:"حلول أمنية احترافية",h1:"شوف كل حاجة. <span>ومتفوتش حاجة.</span>",sub:"أشهر براندات كاميرات المراقبة في مكان واحد. اختار البراند، أضف للسلة، وابعت طلبك في ثواني.",shop:"تسوق الآن",
+s1:"براندات",s2:"موديل",s3:"دعم",f1:"استشارة مجانية",f1d:"نساعدك تختار النظام المناسب",f2:"ضمان على المنتجات",f2d:"على جميع المنتجات",f3:"دعم التركيب",f3d:"إرشاد من فريقنا",
+foot:"الأسعار والبيانات تجريبية وسهلة التعديل",all:"الكل",items:" منتجات",empty:"لا توجد نتائج",cartEmpty:"السلة فارغة",msg:"طلب جديد من orpix:",tl:"الإجمالي",lg:"English"}};
+var D={
+"Hikvision":[["Dome 2MP","Indoor, color night vision, 2.8mm lens","داخلية، رؤية ليلية ملونة، عدسة 2.8mm",950],["Bullet 5MP","Outdoor, IP67 weatherproof","خارجية، مقاومة للمياه IP67",1450],["Turbo HD 4K","8MP for large shops and sites","دقة 8MP للمحلات والمواقع الكبيرة",2300]],
+"Dahua":[["Eyeball 2MP","30m night vision","رؤية ليلية 30 متر",900],["Bullet 4MP","Built-in microphone","ميكروفون مدمج",1500],["PTZ 2MP","Pan, tilt and 25x zoom","تحريك وزوم 25x",4800]],
+"Imou":[["Ranger 2","Wi-Fi, 360° rotation","واي فاي، دوران 360°",1100],["Cue 2","Indoor Wi-Fi, motion alerts","واي فاي داخلية، تنبيه حركة",850],["Bullet 2E","Outdoor Wi-Fi with siren","خارجية واي فاي مع سارينة",1350]],
+"EZVIZ":[["C6N","Indoor 2K, auto tracking","داخلية 2K، تتبع تلقائي",1250],["H8c","Outdoor pan and tilt","خارجية، دوران وإمالة",2100],["BC1","Battery powered, wire-free","تعمل بالبطارية بدون أسلاك",3600]],
+"TP-Link Tapo":[["C200","Indoor Wi-Fi, pan and tilt","داخلية واي فاي، دوران وإمالة",780],["C320WS","Outdoor 4MP, color night","خارجية 4MP، ليل ملون",1650],["C510W","Outdoor, 360° rotation","خارجية، دوران 360°",1900]]};
+var L="en",cart={},cur="all",q="";
+var $=function(i){return document.getElementById(i)};
+var svg='<svg width="60" height="60" viewBox="0 0 56 56" fill="none" stroke="#b79ae6" stroke-width="2.5" stroke-linecap="round"><rect x="6" y="14" width="34" height="20" rx="6"/><circle cx="23" cy="24" r="6"/><path d="M40 20l10-4v16l-10-4M20 34v8M12 44h16"/></svg>';
+function n(x){return x.toLocaleString(L=="ar"?"ar-EG":"en-US")}
+function tabs(){$("tabs").innerHTML=["all"].concat(Object.keys(D)).map(function(b){return '<button class="tab'+(b==cur?' on':'')+'" data-b="'+b+'">'+(b=="all"?T[L].all:b)+'</button>'}).join("")}
+function render(){var out="",any=false,t=T[L];
+ Object.keys(D).forEach(function(b){
+  if(cur!="all"&&cur!=b)return;
+  var list=D[b].map(function(p,i){return{n:p[0],d:L=="ar"?p[2]:p[1],p:p[3],id:b+i,b:b}}).filter(function(p){return (p.n+p.d+p.b).toLowerCase().indexOf(q)>-1});
+  if(!list.length)return;any=true;
+  out+='<section id="'+b+'"><h2><span class="bi">'+b[0]+'</span>'+b+'<small>'+n(list.length)+t.items+'</small></h2><div class="grid">'+list.map(function(p){
+   return '<div class="card"><div class="ic">'+svg+'</div><div class="cb"><span class="tag">'+p.b+'</span><h3>'+p.n+'</h3><p>'+p.d+'</p><div class="pr">'+n(p.p)+' '+t.cur+'</div><button class="btn" data-a="'+p.id+'">'+t.add+'</button></div></div>'}).join("")+'</div></section>'});
+ $("main").innerHTML=any?out:'<div class="empty">'+t.empty+'</div>'}
+function find(id){var b=id.replace(/\d+$/,""),i=+id.slice(b.length),p=D[b][i];return{n:p[0],p:p[3],b:b}}
+function drawCart(){var ids=Object.keys(cart),tt=0,c=0,t=T[L];
+ $("items").innerHTML=ids.length?ids.map(function(id){var p=find(id),k=cart[id];tt+=p.p*k;c+=k;
+  return '<div class="row"><div>'+p.b+' '+p.n+'<br><b>'+n(p.p*k)+'</b> '+t.cur+'</div><div class="q"><button data-m="'+id+'">−</button> '+n(k)+' <button data-p="'+id+'">+</button></div></div>'}).join(""):'<div class="empty">'+t.cartEmpty+'</div>';
+ $("tot").textContent=n(tt);$("cn").textContent=n(c)}
+function lang(){var t=T[L];document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-t]").forEach(function(e){e.innerHTML=t[e.dataset.t]});
+ $("s").placeholder=t.ph;$("lg").textContent=t.lg;tabs();render();drawCart()}
+document.addEventListener("click",function(e){var t=e.target;
+ if(t.dataset.b){cur=t.dataset.b;tabs();render();window.scrollTo({top:cur=="all"?0:400,behavior:"smooth"})}
+ if(t.dataset.a||t.dataset.p){var id=t.dataset.a||t.dataset.p;cart[id]=(cart[id]||0)+1;drawCart();if(t.dataset.a){t.textContent=T[L].added;setTimeout(function(){t.textContent=T[L].add},900)}}
+ if(t.dataset.m){var k=t.dataset.m;cart[k]--;if(cart[k]<=0)delete cart[k];drawCart()}});
+$("s").oninput=function(){q=this.value.toLowerCase();render()};
+$("lg").onclick=function(){L=L=="en"?"ar":"en";lang()};
+$("cb").onclick=function(){$("cart").classList.add("open")};
+$("cx").onclick=function(){$("cart").classList.remove("open")};
+$("wa").onclick=function(){var ids=Object.keys(cart);if(!ids.length)return;var t=T[L];
+ var m=t.msg+"\n"+ids.map(function(id){var p=find(id);return "- "+p.b+" "+p.n+" x "+cart[id]}).join("\n")+"\n"+t.tl+": "+$("tot").textContent+" "+t.cur;
+ window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(m),"_blank")};
+lang();
+</script>
+</body>
+</html>
